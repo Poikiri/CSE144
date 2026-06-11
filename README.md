@@ -5,7 +5,7 @@ Course: CSE 144 Applied Machine Learning (Spring 2026)
 
 Trained Model Weights
 Our final model weights are hosted on Google Drive due to file size constraints. You can download the checkpoint file here:
- [Google Drive Link to Trained Model Weights]
+ [https://drive.google.com/file/d/1s_Yqw11Zt_S5gzU_tWwWZ8kopEtfj5vp/view?usp=sharing]
 
 Kaggle Leaderboard Position
 Our final team submission achieved a public leaderboard score of 80.909%, significantly exceeding the 60% baseline required for full credit.
